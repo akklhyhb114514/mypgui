@@ -1,5 +1,5 @@
 # 最好最全的window模块
-# v3.3 for 五子棋2.0 2025/6/14
+# v4.0 2026/12/16
 import sys
 
 import pygame
