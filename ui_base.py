@@ -1,5 +1,5 @@
 # 所有ui组件的基类
-# v2.0 2026/10/9
+# v3.0 2026/12/16
 # 现在uiBase只负责管理image和rect，所有对image的重新定义都要用uiBase操作
 import ast
 
