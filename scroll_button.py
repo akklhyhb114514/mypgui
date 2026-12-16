@@ -1,5 +1,5 @@
 # 滑动按钮和滑动槽
-# 可用于Text或Container(即将到来)的滑动
+# 可用于Text或Container的滑动条
 # v2.0 2026/12/16
 
 import pygame
