@@ -1,5 +1,5 @@
 # 在程序运行时处理图像
-# v1.2 2025/7/14
+# v3.0 2026/12/16
 import pygame
 
 _numpy_load = False
